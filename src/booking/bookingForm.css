@@ -1,0 +1,67 @@
+.booking-form {
+  margin-top: 1rem;
+  display: grid;
+  gap: 1rem;
+  max-width: 520px;
+}
+
+.fieldset {
+  border: 1px solid rgba(244, 246, 245, 0.14);
+  border-radius: var(--radius);
+  padding: 1rem;
+  background: rgba(18, 38, 29, 0.45);
+  box-shadow: var(--shadow);
+}
+
+.fieldset > legend {
+  padding: 0 0.5rem;
+  color: var(--muted);
+}
+
+.field {
+  display: grid;
+  gap: 0.35rem;
+  margin-bottom: 0.85rem;
+}
+
+.field:last-child {
+  margin-bottom: 0;
+}
+
+label {
+  font-weight: 600;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 0.75rem 0.85rem;
+  border-radius: 12px;
+  border: 1px solid rgba(244, 246, 245, 0.16);
+  background: rgba(11, 20, 16, 0.6);
+  color: var(--text);
+}
+
+input:focus,
+select:focus {
+  outline: 2px solid rgba(244, 206, 20, 0.85);
+  outline-offset: 2px;
+}
+
+.error {
+  color: var(--danger);
+  margin: 0;
+}
+
+.alert {
+  border: 1px solid rgba(255, 107, 107, 0.35);
+  background: rgba(255, 107, 107, 0.12);
+  border-radius: var(--radius);
+  padding: 0.85rem 1rem;
+}
+
+.alert-title {
+  font-weight: 800;
+  margin-bottom: 0.25rem;
+}
+
